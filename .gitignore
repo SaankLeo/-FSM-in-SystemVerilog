@@ -1,0 +1,28 @@
+# Simulation artifacts
+*.vcd
+*.fst
+*.fsdb
+*.vpd
+sim.out
+*.out
+a.out
+
+# Icarus Verilog
+*.vvp
+
+# Verilator
+build/
+obj_dir/
+
+# Editor / OS cruft
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# Coverage / logs
+*.log
+coverage/
+urg/
+*.ucdb
